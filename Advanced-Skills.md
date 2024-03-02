@@ -9,6 +9,40 @@
 8. [Union Find](#union-find)
 
 # Dynamic Programming
+|Number|Difficulty|Title|Solution|Status|
+|---|---|---|---|---|
+|5|Medium|[Longest Palindromic Substring](https://leetcode.com/problems/longest-palindromic-substring/)|[C++](https://gist.github.com/huynhthaihoa/72e9e379d75dbff5615d22bc5a24ed15#file-longest-palindromic-substring)|AC|
+|53|Medium|[Maximum Subarray](https://leetcode.com/problems/maximum-subarray/)|[C++](https://gist.github.com/huynhthaihoa/72e9e379d75dbff5615d22bc5a24ed15#file-maximum-subarray)|AC|
+|62|Medium|[Unique Paths](https://leetcode.com/problems/unique-paths/)|[C++](https://gist.github.com/huynhthaihoa/72e9e379d75dbff5615d22bc5a24ed15#file-unique-paths)|AC|
+|63|Medium|[Unique Paths II](https://leetcode.com/problems/unique-paths-ii/)|[C++](https://gist.github.com/huynhthaihoa/72e9e379d75dbff5615d22bc5a24ed15#file-unique-paths-ii)|AC|
+|64|Medium|[Minimum Path Sum](https://leetcode.com/problems/minimum-path-sum/)|[C++](https://gist.github.com/huynhthaihoa/72e9e379d75dbff5615d22bc5a24ed15#file-minimum-path-sum)|AC|
+|70|Easy|[Climbing Stairs](https://leetcode.com/problems/climbing-stairs/)|[C++](https://gist.github.com/huynhthaihoa/72e9e379d75dbff5615d22bc5a24ed15#file-climbing-stairs)|AC|
+|91|Medium|[Decode Ways](https://leetcode.com/problems/decode-ways/)|[C++](https://gist.github.com/huynhthaihoa/72e9e379d75dbff5615d22bc5a24ed15#file-decode-ways)|AC|
+|97|Medium|[Interleaving String](https://leetcode.com/problems/interleaving-string/)|[C++](https://gist.github.com/huynhthaihoa/72e9e379d75dbff5615d22bc5a24ed15#file-interleaving-string)|TLE (99/106)|
+|118|Easy|[Pascal's Triangle](https://leetcode.com/problems/pascals-triangle/)|[C++](https://gist.github.com/huynhthaihoa/72e9e379d75dbff5615d22bc5a24ed15#file-pascals-triangle)|AC|
+|119|Easy|[Pascal's Triangle II](https://leetcode.com/problems/pascals-triangle-ii/)|[C++](https://gist.github.com/huynhthaihoa/72e9e379d75dbff5615d22bc5a24ed15#file-pascals-triangle-ii)|AC|
+|121|Easy|[Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/)|[C++](https://gist.github.com/huynhthaihoa/72e9e379d75dbff5615d22bc5a24ed15#file-best-time-to-buy-and-sell-stock)|AC|
+|122|Medium|[Best Time to Buy and Sell Stock II](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii/)|[C++](https://gist.github.com/huynhthaihoa/72e9e379d75dbff5615d22bc5a24ed15#file-best-time-to-buy-and-sell-stock-ii)|TLE (198/200)|
+|139|Medium|[Word Break](https://leetcode.com/problems/word-break/)|[C++](https://gist.github.com/huynhthaihoa/72e9e379d75dbff5615d22bc5a24ed15#file-word-break)|TLE (35/45)|
+|198|Medium|[House Robber](https://leetcode.com/problems/house-robber/)|[C++](https://gist.github.com/huynhthaihoa/72e9e379d75dbff5615d22bc5a24ed15#file-house-robber)|AC|
+|279|Medium|[Perfect Squares](https://leetcode.com/problems/perfect-squares/)|[C++](https://gist.github.com/huynhthaihoa/72e9e379d75dbff5615d22bc5a24ed15#file-perfect-squares)|AC|
+|337|Medium|[House Robber III](https://leetcode.com/problems/house-robber-iii/)|[C++](https://gist.github.com/huynhthaihoa/72e9e379d75dbff5615d22bc5a24ed15#file-house-robber-iii)|AC|
+|357|Medium|[Count Numbers with Unique Digits](https://leetcode.com/problems/count-numbers-with-unique-digits/)|[C++](https://gist.github.com/huynhthaihoa/72e9e379d75dbff5615d22bc5a24ed15#file-count-numbers-with-unique-digits)|AC|
+|576|Medium|[Out of Boundary Paths](https://leetcode.com/problems/out-of-boundary-paths/)|[C++](https://gist.github.com/huynhthaihoa/72e9e379d75dbff5615d22bc5a24ed15#file-out-of-boundary-paths)|TLE (80/94)|
+|678|Medium|[Valid Parenthesis String](https://leetcode.com/problems/valid-parenthesis-string/)|[C++](https://gist.github.com/huynhthaihoa/72e9e379d75dbff5615d22bc5a24ed15#file-valid-parenthesis-string)|AC|
+|688|Medium|[Knight Probability in Chessboard](https://leetcode.com/problems/knight-probability-in-chessboard/)|[C++](https://gist.github.com/huynhthaihoa/72e9e379d75dbff5615d22bc5a24ed15#file-knight-probability-in-chessboard)|AC|
+|718|Medium|[Maximum Length of Repeated Subarray](https://leetcode.com/problems/maximum-length-of-repeated-subarray/)|[C++](https://gist.github.com/huynhthaihoa/72e9e379d75dbff5615d22bc5a24ed15#file-maximum-length-of-repeated-subarray)|AC|
+|845|Medium|[Longest Mountain in Array](https://leetcode.com/problems/longest-mountain-in-array/)|[C++](https://gist.github.com/huynhthaihoa/72e9e379d75dbff5615d22bc5a24ed15#file-longest-mountain-in-array)|AC|
+|871|Hard|[Minimum Number of Refueling Stops](https://leetcode.com/problems/minimum-number-of-refueling-stops/)|[C++](https://gist.github.com/huynhthaihoa/72e9e379d75dbff5615d22bc5a24ed15#file-minimum-number-of-refueling-stops)|TLE (114/198)|
+|931|Medium|[Minimum Falling Path Sum](https://leetcode.com/problems/minimum-falling-path-sum/)|[C++](https://gist.github.com/huynhthaihoa/72e9e379d75dbff5615d22bc5a24ed15#file-minimum-falling-path-sum)|AC|
+|509|Easy|[Fibonacci Number](https://leetcode.com/problems/fibonacci-number/)|[C++](https://gist.github.com/huynhthaihoa/72e9e379d75dbff5615d22bc5a24ed15#file-fibonacci-number)|AC|
+|1048|Medium|[Longest String Chain](https://leetcode.com/problems/longest-string-chain/)|[C++](https://gist.github.com/huynhthaihoa/72e9e379d75dbff5615d22bc5a24ed15#file-longest-string-chain)|AC|
+|1137|Easy|[N-th Tribonacci Number](https://leetcode.com/problems/n-th-tribonacci-number/)|[C++](https://gist.github.com/huynhthaihoa/72e9e379d75dbff5615d22bc5a24ed15#file-n-th-tribonacci-number)|AC|
+|1402|Hard|[Reducing Dishes](https://leetcode.com/problems/reducing-dishes/)|[C++](https://gist.github.com/huynhthaihoa/72e9e379d75dbff5615d22bc5a24ed15#file-reducing-dishes)|AC|
+|1578|Medium|[Minimum Time to Make Rope Colorful](https://leetcode.com/problems/minimum-time-to-make-rope-colorful/)|[C++](https://gist.github.com/huynhthaihoa/72e9e379d75dbff5615d22bc5a24ed15#file-minimum-time-to-make-rope-colorful)|AC|
+|1641|Medium|[Count Sorted Vowel Strings](https://leetcode.com/problems/count-sorted-vowel-strings/)|[C++](https://gist.github.com/huynhthaihoa/72e9e379d75dbff5615d22bc5a24ed15#file-count-sorted-vowel-strings)|AC|
+|1937|Medium|[Maximum Number of Points with Cost](https://leetcode.com/problems/maximum-number-of-points-with-cost/)|[C++](https://gist.github.com/huynhthaihoa/72e9e379d75dbff5615d22bc5a24ed15#file-maximum-number-of-points-with-cost)|AC|
+|2100|Medium|[Find Good Days to Rob the Bank](https://leetcode.com/problems/find-good-days-to-rob-the-bank/)|[C++](https://gist.github.com/huynhthaihoa/72e9e379d75dbff5615d22bc5a24ed15#file-find-good-days-to-rob-the-bank)|AC|
 
 # Divide and Conquer
 |Number|Difficulty|Title|Solution|Status|
