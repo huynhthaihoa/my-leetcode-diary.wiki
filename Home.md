@@ -8,8 +8,8 @@ Specifically, there are 3 skill groups includes **Fundamental Skills**, **Interm
 - **[Advanced Skills](https://github.com/huynhthaihoa/my-leetcode-diary/wiki/Advanced-Skills)** consists of these skills: **Dynamic Programming**, **Divide and Conquer**, **Backtracking**, **Rolling Hash**, **Data Stream**, **Trie**, **Quickselect**, **Union Find**.
 
 For each skill listed above, the list of problems and their corresponding solution are being updated. Each problem contains this information:
-- **Number**: the problem number
-- **Difficulty**: difficulty level, one of _Easy_, _Medium_, and _Hard_
+- **Number**: the problem number.
+- **Difficulty**: difficulty level, one of _Easy_, _Medium_, and _Hard_.
 - **Title**: the problem title and the corresponding Leetcode link.
 - **Solution**: my solution to the problem, might be implemented in C++, Python, or other languages.
 - **Status**: status of the solution, one of _AC_ and _TLE_
