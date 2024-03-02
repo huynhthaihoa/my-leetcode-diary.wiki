@@ -28,6 +28,24 @@
 | 63| Medium|[Unique Paths II](https://leetcode.com/problems/unique-paths-ii/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-unique-paths-ii)| AC |
 | 64| Medium|[Minimum Path Sum](https://leetcode.com/problems/minimum-path-sum/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-minimum-path-sum)| AC |
 | 66| Easy|[Plus One](https://leetcode.com/problems/plus-one/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-plus-one)|AC|
+| 73|Medium|[Set Matrix Zeroes](https://leetcode.com/problems/set-matrix-zeroes/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-set-matrix-zeroes)|AC|
+| 74|Medium|[Search a 2D Matrix](https://leetcode.com/problems/search-a-2d-matrix/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-search-a-2d-matrix)|AC|
+| 75|Medium|[Sort Colors](https://leetcode.com/problems/sort-colors/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-sort-colors)|AC|
+| 78|Medium|[Subsets](https://leetcode.com/problems/subsets/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-subsets)|AC|
+| 80|Medium|[Remove Duplicates from Sorted Array II](https://leetcode.com/problems/remove-duplicates-from-sorted-array-ii/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-remove-duplicates-from-sorted-array-ii)|AC|
+| 84|Hard|[Largest Rectangle in Histogram](https://leetcode.com/problems/largest-rectangle-in-histogram/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-largest-rectangle-in-histogram)|TLE (93/96)|
+| 88| Easy|[Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-merge-sorted-array)|AC|
+| 90| Medium|[Subsets II](https://leetcode.com/problems/subsets-ii/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-subsets-ii)|AC|
+| 118| Easy|[Pascal's Triangle](https://leetcode.com/problems/pascals-triangle/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-pascals-triangle)|AC|
+| 119| Easy|[Pascal's Triangle II](https://leetcode.com/problems/pascals-triangle-ii/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-pascals-triangle-ii)|AC|
+| 121| Easy|[Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-best-time-to-buy-and-sell-stock)|AC|
+| 122| Medium|[Best Time to Buy and Sell Stock II](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-best-time-to-buy-and-sell-stock-ii)|TLE (198/200)|
+| 128|Medium|[Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-best-time-to-buy-and-sell-stock-ii)|AC|
+| 139|Hard|[Word Break](https://leetcode.com/problems/word-break/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-word-break)|TLE (35/45)|
+| 153|Medium|[Find Minimum in Rotated Sorted Array](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-find-minimum-in-rotated-sorted-array)|AC|
+| 162|Medium|[Find Peak Element](https://leetcode.com/problems/find-peak-element/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-find-peak-element)|AC|
+| 167|Medium|[Two Sum II - Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-two-sum-ii-input-array-is-sorted)|AC|
+| 169|Easy|[Majority Element](https://leetcode.com/problems/majority-element/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-majority-element)|AC|
 
 # String
 
