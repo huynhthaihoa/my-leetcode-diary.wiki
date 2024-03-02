@@ -11,16 +11,26 @@
 # Dynamic Programming
 
 # Divide and Conquer
+|Number|Difficulty|Title|Solution|Status|
+|---|---|---|---|---|
+|53|Medium|[Maximum Subarray](https://leetcode.com/problems/maximum-subarray/)|[C++](https://gist.github.com/huynhthaihoa/11055aa4c751f431482267eeb39e6dd1#file-maximum-subarray)|AC|
+|169|Easy|[Majority Element](https://leetcode.com/problems/majority-element/)|[C++](https://gist.github.com/huynhthaihoa/11055aa4c751f431482267eeb39e6dd1#file-majority-element)|AC|
+|190|Easy|[Reverse Bits](https://leetcode.com/problems/reverse-bits/)|[C++](https://gist.github.com/huynhthaihoa/11055aa4c751f431482267eeb39e6dd1#file-reverse-bits)|AC|
+|191|Easy|[Number of 1 Bits](https://leetcode.com/problems/number-of-1-bits/)|[C++](https://gist.github.com/huynhthaihoa/11055aa4c751f431482267eeb39e6dd1#file-number-of-1-bits)|AC|
+|215|Medium|[Kth Largest Element in an Array](https://leetcode.com/problems/kth-largest-element-in-an-array/)|[C++](https://gist.github.com/huynhthaihoa/11055aa4c751f431482267eeb39e6dd1#file-kth-largest-element-in-an-array)|AC|
+|240|Medium|[Search a 2D Matrix II](https://leetcode.com/problems/search-a-2d-matrix-ii/)|[C++](https://gist.github.com/huynhthaihoa/11055aa4c751f431482267eeb39e6dd1#file-search-a-2d-matrix-ii)|AC|
+|347|Medium|[Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/)|[C++](https://gist.github.com/huynhthaihoa/11055aa4c751f431482267eeb39e6dd1#file-top-k-frequent-elements)|AC|
 
 # Backtracking
 |Number|Difficulty|Title|Solution|Status|
 |---|---|---|---|---|
-|17|Medium|[Letter Combinations of a Phone Number](https://leetcode.com/problems/letter-combinations-of-a-phone-number/)|---|AC|
-|39|Medium|[Combination Sum](https://leetcode.com/problems/combination-sum/)|---|AC|
-|78|Medium|[Subsets](https://leetcode.com/problems/subsets/)|---|AC|
-|90|Medium|[Subsets II](https://leetcode.com/problems/subsets-ii/)|---|AC|
-|90|Medium|[Subsets II](https://leetcode.com/problems/subsets-ii/)|---|AC|
-|90|Medium|[Subsets II](https://leetcode.com/problems/subsets-ii/)|---|AC|
+|17|Medium|[Letter Combinations of a Phone Number](https://leetcode.com/problems/letter-combinations-of-a-phone-number/)|[C++](https://gist.github.com/huynhthaihoa/f63134af871834934d80a0bbebaf104c#file-letter-combinations-of-a-phone-number)|AC|
+|39|Medium|[Combination Sum](https://leetcode.com/problems/combination-sum/)|[C++](https://gist.github.com/huynhthaihoa/f63134af871834934d80a0bbebaf104c#file-combination-sum)|AC|
+|78|Medium|[Subsets](https://leetcode.com/problems/subsets/)|[C++](https://gist.github.com/huynhthaihoa/f63134af871834934d80a0bbebaf104c#file-subsets)|AC|
+|90|Medium|[Subsets II](https://leetcode.com/problems/subsets-ii/)|[C++](https://gist.github.com/huynhthaihoa/f63134af871834934d80a0bbebaf104c#file-subsets-ii)|AC|
+|357|Medium|[Count Numbers with Unique Digits](https://leetcode.com/problems/count-numbers-with-unique-digits/)|[C++](https://gist.github.com/huynhthaihoa/f63134af871834934d80a0bbebaf104c#file-count-numbers-with-unique-digits)|AC|
+|784|Medium|[Letter Case Permutation](https://leetcode.com/problems/letter-case-permutation/)|[C++](https://gist.github.com/huynhthaihoa/f63134af871834934d80a0bbebaf104c#file-letter-case-permutation)|AC|
+
 # Rolling Hash
 |Number|Difficulty|Title|Solution|Status|
 |---|---|---|---|---|
