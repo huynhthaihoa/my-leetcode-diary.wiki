@@ -12,8 +12,8 @@ For each skill listed above, the list of problems and their corresponding soluti
 - **Difficulty**: difficulty level, one of _Easy_, _Medium_, and _Hard_.
 - **Title**: the problem title and the corresponding Leetcode link.
 - **Solution**: my solution to the problem, might be implemented in C++, Python, or other languages.
-- **Status**: status of the solution, one of _AC_ and _TLE_
+- **Status**: status of the solution, one of _AC_ and _TLE (x/y)_
    - If the status is _AC_, it does mean the solution passes every test case.
-   - If the status is _TLE_, it does mean the solution gets Time Limit Exceeded.
+   - If the status is _TLE (x/y)_, it does mean the solution gets Time Limit Exceeded after passing _x_ test cases over _y_ test cases in total.
 
 
