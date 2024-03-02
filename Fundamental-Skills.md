@@ -22,6 +22,12 @@
 | 48| Medium| [Rotate Image](https://leetcode.com/problems/rotate-image/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-rotate-image)| AC |
 | 49| Medium| [Group Anagrams](https://leetcode.com/problems/group-anagrams/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-group-anagrams)| AC |
 | 53| Medium| [Maximum Subarray](https://leetcode.com/problems/maximum-subarray/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-maximum-subarray)| AC |
+| 54| Medium|[Spiral Matrix](https://leetcode.com/problems/spiral-matrix/)|[C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-spiral-matrix)| AC |
+| 56| Medium|[Merge Intervals](https://leetcode.com/problems/merge-intervals/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-merge-intervals)| AC |
+| 59| Medium|[Spiral Matrix II](https://leetcode.com/problems/spiral-matrix-ii/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-spiral-matrix-ii)| AC |
+| 63| Medium|[Unique Paths II](https://leetcode.com/problems/unique-paths-ii/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-unique-paths-ii)| AC |
+| 64| Medium|[Minimum Path Sum](https://leetcode.com/problems/minimum-path-sum/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-minimum-path-sum)| AC |
+| 66| Easy|[Plus One](https://leetcode.com/problems/plus-one/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-plus-one)|AC|
 
 # String
 
