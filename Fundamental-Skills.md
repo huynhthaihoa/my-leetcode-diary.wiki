@@ -34,6 +34,26 @@
 # Matrix
 
 # Stack
+|Number|Difficulty|Title|Solution|Status|
+|---|---|---|---|---|
+|20|Easy|[Valid Parentheses](https://leetcode.com/problems/valid-parentheses/)|[C++](https://gist.github.com/huynhthaihoa/e69a7cea261519ad390b65455a3c16fd#file-valid-parentheses)|AC|
+|84|Hard|[Largest Rectangle in Histogram](https://leetcode.com/problems/largest-rectangle-in-histogram/)|[C++](https://gist.github.com/huynhthaihoa/e69a7cea261519ad390b65455a3c16fd#file-largest-rectangle-in-histogram)|TLE (87/96)|
+|155|Medium|[Min Stack](https://leetcode.com/problems/min-stack/)|[C++](https://gist.github.com/huynhthaihoa/e69a7cea261519ad390b65455a3c16fd#file-min-stack)|AC|
+|445|Medium|[Add Two Numbers II](https://leetcode.com/problems/add-two-numbers-ii/)|[C++](https://gist.github.com/huynhthaihoa/e69a7cea261519ad390b65455a3c16fd#file-add-two-numbers-ii)|AC|
+|456|Medium|[132 Pattern](https://leetcode.com/problems/132-pattern/)|[C++](https://gist.github.com/huynhthaihoa/e69a7cea261519ad390b65455a3c16fd#file-132-pattern)|TLE (91/96)|
+|678|Medium|[Valid Parenthesis String](https://leetcode.com/problems/valid-parenthesis-string/)|[C++](https://gist.github.com/huynhthaihoa/e69a7cea261519ad390b65455a3c16fd#file-valid-parenthesis-string)|AC|
+|682|Easy|[Baseball Game](https://leetcode.com/problems/baseball-game/)|[C++](https://gist.github.com/huynhthaihoa/e69a7cea261519ad390b65455a3c16fd#file-baseball-game)|AC|
+|735|Medium|[Asteroid Collision](https://leetcode.com/problems/asteroid-collision/)|[C++](https://gist.github.com/huynhthaihoa/e69a7cea261519ad390b65455a3c16fd#file-asteroid-collision)|AC|
+|739|Medium|[Daily Temperatures](https://leetcode.com/problems/daily-temperatures/)|[C++](https://gist.github.com/huynhthaihoa/e69a7cea261519ad390b65455a3c16fd#file-daily-temperatures)|AC|
+|844|Easy|[Backspace String Compare](https://leetcode.com/problems/backspace-string-compare/)|[C++](https://gist.github.com/huynhthaihoa/e69a7cea261519ad390b65455a3c16fd#file-backspace-string-compare)|AC|
+|880|Easy|[Decoded String at Index](https://leetcode.com/problems/decoded-string-at-index/)|[C++](https://gist.github.com/huynhthaihoa/e69a7cea261519ad390b65455a3c16fd#file-decoded-string-at-index)|MLE (35/45)|
+|921|Medium|[Minimum Add to Make Parentheses Valid](https://leetcode.com/problems/minimum-add-to-make-parentheses-valid/)|[C++](https://gist.github.com/huynhthaihoa/e69a7cea261519ad390b65455a3c16fd#file-minimum-add-to-make-parentheses-valid)|AC|
+|1209|Medium|[Remove All Adjacent Duplicates in String II](https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string-ii/)|[C++](https://gist.github.com/huynhthaihoa/e69a7cea261519ad390b65455a3c16fd#file-remove-all-adjacent-duplicates-in-string-ii)|TLE (16/20)|
+|1381|Medium|[Design a Stack With Increment Operation](https://leetcode.com/problems/design-a-stack-with-increment-operation/)|[C++](https://gist.github.com/huynhthaihoa/e69a7cea261519ad390b65455a3c16fd#file-design-a-stack-with-increment-operation)|AC|
+|1472|Medium|[Design Browser History](https://leetcode.com/problems/design-browser-history/)|[C++](https://gist.github.com/huynhthaihoa/e69a7cea261519ad390b65455a3c16fd#file-design-browser-history)|AC|
+|1475|Easy|[Final Prices With a Special Discount in a Shop](https://leetcode.com/problems/final-prices-with-a-special-discount-in-a-shop/)|[C++](https://gist.github.com/huynhthaihoa/e69a7cea261519ad390b65455a3c16fd#file-final-prices-with-a-special-discount-in-a-shop)|AC|
+|1598|Easy|[Crawler Log Folder](https://leetcode.com/problems/crawler-log-folder/)|[C++](https://gist.github.com/huynhthaihoa/e69a7cea261519ad390b65455a3c16fd#file-crawler-log-folder)|AC|
+|2289|Medium|[Steps to Make Array Non-decreasing](https://leetcode.com/problems/steps-to-make-array-non-decreasing/)|[C++](https://gist.github.com/huynhthaihoa/e69a7cea261519ad390b65455a3c16fd#file-steps-to-make-array-non-decreasing)|TLE (79/86)|
 
 # Linked List
 |Number|Difficulty|Title|Solution|Status|
