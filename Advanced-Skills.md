@@ -9,6 +9,9 @@
 8. [Union Find](#union-find)
 
 # Dynamic Programming
+## Full list
+https://leetcode.com/tag/dynamic-programming/
+## Problem with solution
 |Number|Difficulty|Title|Solution|Status|
 |---|---|---|---|---|
 |5|Medium|[Longest Palindromic Substring](https://leetcode.com/problems/longest-palindromic-substring/)|[C++](https://gist.github.com/huynhthaihoa/72e9e379d75dbff5615d22bc5a24ed15#file-longest-palindromic-substring)|AC|
@@ -45,6 +48,9 @@
 |2100|Medium|[Find Good Days to Rob the Bank](https://leetcode.com/problems/find-good-days-to-rob-the-bank/)|[C++](https://gist.github.com/huynhthaihoa/72e9e379d75dbff5615d22bc5a24ed15#file-find-good-days-to-rob-the-bank)|AC|
 
 # Divide and Conquer
+## Full list
+https://leetcode.com/tag/divide-and-conquer/
+## Problem with solution
 |Number|Difficulty|Title|Solution|Status|
 |---|---|---|---|---|
 |53|Medium|[Maximum Subarray](https://leetcode.com/problems/maximum-subarray/)|[C++](https://gist.github.com/huynhthaihoa/11055aa4c751f431482267eeb39e6dd1#file-maximum-subarray)|AC|
@@ -56,6 +62,9 @@
 |347|Medium|[Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/)|[C++](https://gist.github.com/huynhthaihoa/11055aa4c751f431482267eeb39e6dd1#file-top-k-frequent-elements)|AC|
 
 # Backtracking
+## Full list
+https://leetcode.com/tag/backtracking/
+## Problem with solution
 |Number|Difficulty|Title|Solution|Status|
 |---|---|---|---|---|
 |17|Medium|[Letter Combinations of a Phone Number](https://leetcode.com/problems/letter-combinations-of-a-phone-number/)|[C++](https://gist.github.com/huynhthaihoa/f63134af871834934d80a0bbebaf104c#file-letter-combinations-of-a-phone-number)|AC|
@@ -66,6 +75,9 @@
 |784|Medium|[Letter Case Permutation](https://leetcode.com/problems/letter-case-permutation/)|[C++](https://gist.github.com/huynhthaihoa/f63134af871834934d80a0bbebaf104c#file-letter-case-permutation)|AC|
 
 # Rolling Hash
+## Full list
+https://leetcode.com/tag/rolling-hash/
+## Problem with solution
 |Number|Difficulty|Title|Solution|Status|
 |---|---|---|---|---|
 |187|Medium|[Repeated DNA Sequences](https://leetcode.com/problems/repeated-dna-sequences/)|[C++](https://gist.github.com/huynhthaihoa/869432814564558551eb3bf6600ed025#file-repeated-dna-sequences)|AC|
@@ -74,6 +86,9 @@
 |3034|Medium|[Number of Subarrays That Match a Pattern I](https://leetcode.com/problems/number-of-subarrays-that-match-a-pattern-i/)|[C++](https://gist.github.com/huynhthaihoa/869432814564558551eb3bf6600ed025#file-number-of-subarrays-that-match-a-pattern-i)|AC|
 
 # Data Stream
+## Full list
+https://leetcode.com/tag/data-stream/
+## Problem with solution
 |Number|Difficulty|Title|Solution|Status|
 |---|---|---|---|---|
 |703|Easy|[Kth Largest Element in a Stream](https://leetcode.com/problems/kth-largest-element-in-a-stream/)|[C++](https://gist.github.com/huynhthaihoa/33a474cee56632ab8a81d8655aaac8d6#file-kth-largest-element-in-a-stream)|AC|
@@ -82,6 +97,9 @@
 |1472|Medium|[Design Browser History](https://leetcode.com/problems/design-browser-history/)|[C++](https://gist.github.com/huynhthaihoa/33a474cee56632ab8a81d8655aaac8d6#file-design-browser-history)|AC|
 
 # Trie
+## Full list
+https://leetcode.com/tag/trie/
+## Problem with solution
 |Number|Difficulty|Title|Solution|Status|
 |---|---|---|---|---|
 | 14  | Easy  | [Longest Common Prefix](https://leetcode.com/problems/longest-common-prefix/)  | [C++](https://gist.github.com/huynhthaihoa/c0270279f801ae5e608be42004676a9c#file-longest-common-prefix)  | AC  |
@@ -90,12 +108,18 @@
 | 211| Medium| [Design Add and Search Words Data Structure](https://leetcode.com/problems/design-add-and-search-words-data-structure/)  | [C++](https://gist.github.com/huynhthaihoa/c0270279f801ae5e608be42004676a9c#file-design-add-and-search-words-data-structure) | AC|
 
 # Quickselect
+## Full list
+https://leetcode.com/tag/quickselect/
+## Problem with solution
 |Number|Difficulty|Title|Solution|Status|
 |---|---|---|---|---|
 | 215| Medium  |[Kth Largest Element in an Array](https://leetcode.com/problems/kth-largest-element-in-an-array/)| [C++](https://gist.github.com/huynhthaihoa/d00cd29fffe596e5892091fc6c5114f4#file-kth-largest-element-in-an-array)| AC  |
 |347| Medium|[Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) |[C++](https://gist.github.com/huynhthaihoa/d00cd29fffe596e5892091fc6c5114f4#file-top-k-frequent-elements)|AC |
 
 # Union Find
+## Full list
+https://leetcode.com/tag/union-find/
+## Problem with solution
 |Number|Difficulty|Title|Solution|Status|
 |---|---|---|---|---|
 | 128  | Medium  |[Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/)| [C++](https://gist.github.com/huynhthaihoa/2f14cad905b64e2eb9ddfd5204afaa4c#file-longest-consecutive-sequence)| AC  |
