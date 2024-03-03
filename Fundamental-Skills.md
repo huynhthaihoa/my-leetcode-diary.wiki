@@ -9,6 +9,9 @@
 8. [Linked List](#linked-list)
 
 # Array
+## Full list
+https://leetcode.com/tag/array/
+## Problem with solution
 |Number|Difficulty|Title|Solution|Status|
 |---|---|---|---|---|
 | 1  | Easy  | [Two Sum](https://leetcode.com/problems/two-sum/)  |  [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-two-sum) | AC |
@@ -219,8 +222,43 @@
 # Simulation
 
 # Matrix
+## Full list
+https://leetcode.com/tag/matrix/
+## Problem with solution
+|Number|Difficulty|Title|Solution|Status|
+|---|---|---|---|---|
+| 48| Medium| [Rotate Image](https://leetcode.com/problems/rotate-image/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-rotate-image)| AC |
+| 54| Medium|[Spiral Matrix](https://leetcode.com/problems/spiral-matrix/)|[C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-spiral-matrix)| AC |
+| 59| Medium|[Spiral Matrix II](https://leetcode.com/problems/spiral-matrix-ii/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-spiral-matrix-ii)| AC |
+| 63| Medium|[Unique Paths II](https://leetcode.com/problems/unique-paths-ii/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-unique-paths-ii)| AC |
+| 64| Medium|[Minimum Path Sum](https://leetcode.com/problems/minimum-path-sum/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-minimum-path-sum)| AC |
+| 73|Medium|[Set Matrix Zeroes](https://leetcode.com/problems/set-matrix-zeroes/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-set-matrix-zeroes)|AC|
+| 74|Medium|[Search a 2D Matrix](https://leetcode.com/problems/search-a-2d-matrix/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-search-a-2d-matrix)|AC|
+| 240|Medium|[Search a 2D Matrix II](https://leetcode.com/problems/search-a-2d-matrix-ii/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-search-a-2d-matrix-ii)|AC|
+| 289|Medium|[Game of Life](https://leetcode.com/problems/game-of-life/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-game-of-life)|AC|
+| 304|Medium|[Range Sum Query 2D - Immutable](https://leetcode.com/problems/range-sum-query-2d-immutable/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-range-sum-query-2d-immutable)|TLE (17/24)|
+| 733|Easy|[Flood Fill](https://leetcode.com/problems/flood-fill/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-flood-fill)|AC|
+| 807|Medium|[Max Increase to Keep City Skyline](https://leetcode.com/problems/max-increase-to-keep-city-skyline/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-max-increase-to-keep-city-skyline)|AC|
+| 832|Easy|[Flipping an Image](https://leetcode.com/problems/flipping-an-image/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-flipping-an-image)|AC|
+| 867|Easy|[Transpose Matrix](https://leetcode.com/problems/transpose-matrix/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-transpose-matrix)|AC|
+| 931|Medium|[Minimum Falling Path Sum](https://leetcode.com/problems/minimum-falling-path-sum/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-minimum-falling-path-sum)|AC|
+|1260|Easy|[Shift 2D Grid](https://leetcode.com/problems/shift-2d-grid/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-shift-2d-grid)|AC|
+|1314|Medium|[Matrix Block Sum](https://leetcode.com/problems/matrix-block-sum/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-matrix-block-sum)|AC|
+|1337|Easy|[The K Weakest Rows in a Matrix](https://leetcode.com/problems/the-k-weakest-rows-in-a-matrix/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-the-k-weakest-rows-in-a-matrix)|AC|
+|1351|Easy|[Count Negative Numbers in a Sorted Matrix](https://leetcode.com/problems/count-negative-numbers-in-a-sorted-matrix/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-count-negative-numbers-in-a-sorted-matrix)|AC|
+|1476|Easy|[Subrectangle Queries](https://leetcode.com/problems/subrectangle-queries/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-subrectangle-queries)|AC|
+|1572|Easy|[Matrix Diagonal Sum](https://leetcode.com/problems/matrix-diagonal-sum/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-matrix-diagonal-sum)|AC|
+|1672|Easy|[Richest Customer Wealth](https://leetcode.com/problems/richest-customer-wealth/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-richest-customer-wealth)|AC|
+|1886|Easy|[Determine Whether Matrix Can Be Obtained By Rotation](https://leetcode.com/problems/determine-whether-matrix-can-be-obtained-by-rotation/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-determine-whether-matrix-can-be-obtained-by-rotation)|AC|
+|2125|Medium|[Number of Laser Beams in a Bank](https://leetcode.com/problems/number-of-laser-beams-in-a-bank/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-number-of-laser-beams-in-a-bank)|AC|
+|2428|Medium|[Maximum Sum of an Hourglass](https://leetcode.com/problems/maximum-sum-of-an-hourglass/)| [C++](https://gist.github.com/huynhthaihoa/367bb02ea0105c924c9c2a2ddeab47ff#file-maximum-sum-of-an-hourglass)|AC|
 
 # Stack
+## Full list
+https://leetcode.com/tag/stack/
+## Problem with solution
+|Number|Difficulty|Title|Solution|Status|
+|---|---|---|---|---|
 |Number|Difficulty|Title|Solution|Status|
 |---|---|---|---|---|
 |20|Easy|[Valid Parentheses](https://leetcode.com/problems/valid-parentheses/)|[C++](https://gist.github.com/huynhthaihoa/e69a7cea261519ad390b65455a3c16fd#file-valid-parentheses)|AC|
@@ -243,6 +281,9 @@
 |2289|Medium|[Steps to Make Array Non-decreasing](https://leetcode.com/problems/steps-to-make-array-non-decreasing/)|[C++](https://gist.github.com/huynhthaihoa/e69a7cea261519ad390b65455a3c16fd#file-steps-to-make-array-non-decreasing)|TLE (79/86)|
 
 # Linked List
+## Full list
+https://leetcode.com/tag/linked-list/
+## Problem with solution
 |Number|Difficulty|Title|Solution|Status|
 |---|---|---|---|---|
 |2|Medium|[Add Two Numbers](https://leetcode.com/problems/add-two-numbers/)|[C++](https://gist.github.com/huynhthaihoa/8f5d846da60506f62da7cf4e9e046031#file-add-two-numbers)|AC|
