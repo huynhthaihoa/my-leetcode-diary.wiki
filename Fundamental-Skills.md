@@ -220,6 +220,40 @@ https://leetcode.com/tag/array/
 # Two Pointers
 
 # Simulation
+## Full list
+https://leetcode.com/tag/simulation/
+## Problem with solution
+|Number|Difficulty|Title|Solution|Status|
+|---|---|---|---|---|
+| 54| Medium|[Spiral Matrix](https://leetcode.com/problems/spiral-matrix/)|[C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-spiral-matrix)| AC |
+| 59| Medium|[Spiral Matrix II](https://leetcode.com/problems/spiral-matrix-ii/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-spiral-matrix-ii)| AC |
+| 67| Easy|[Add Binary](https://leetcode.com/problems/add-binary/)| [C++](https://gist.github.com/huynhthaihoa/6ffcfd23ea69dc2517794bd50c396e20#file-add-binary)| AC |
+| 289|Medium|[Game of Life](https://leetcode.com/problems/game-of-life/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-game-of-life)|AC|
+| 415|Easy|[Add Strings](https://leetcode.com/problems/add-strings/)| [C++](https://gist.github.com/huynhthaihoa/6ffcfd23ea69dc2517794bd50c396e20#file-add-strings)|AC|
+| 495|Easy|[Teemo Attacking](https://leetcode.com/problems/teemo-attacking/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-teemo-attacking)|AC|
+| 657|Easy|[Robot Return to Origin](https://leetcode.com/problems/robot-return-to-origin/)| [C++](https://gist.github.com/huynhthaihoa/6ffcfd23ea69dc2517794bd50c396e20#file-robot-return-to-origin)|AC|
+| 682|Easy|[Baseball Game](https://leetcode.com/problems/baseball-game/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-baseball-game)|AC|
+| 735|Medium|[Asteroid Collision](https://leetcode.com/problems/asteroid-collision/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-asteroid-collision)|AC|
+| 832|Easy|[Flipping an Image](https://leetcode.com/problems/flipping-an-image/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-flipping-an-image)|AC|
+|844|Easy|[Backspace String Compare](https://leetcode.com/problems/backspace-string-compare/)|[C++](https://gist.github.com/huynhthaihoa/e69a7cea261519ad390b65455a3c16fd#file-backspace-string-compare)|AC|
+| 867|Easy|[Transpose Matrix](https://leetcode.com/problems/transpose-matrix/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-transpose-matrix)|AC|
+| 950|Medium|[Reveal Cards In Increasing Order](https://leetcode.com/problems/reveal-cards-in-increasing-order/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-reveal-cards-in-increasing-order)|AC|
+|1103| Easy|[Distribute Candies to People](https://leetcode.com/problems/distribute-candies-to-people/)| [C++](https://gist.github.com/huynhthaihoa/6ffcfd23ea69dc2517794bd50c396e20#file-distribute-candies-to-people)| AC |
+|1260|Easy|[Shift 2D Grid](https://leetcode.com/problems/shift-2d-grid/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-shift-2d-grid)|AC|
+|1389|Easy|[Create Target Array in the Given Order](https://leetcode.com/problems/create-target-array-in-the-given-order/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-create-target-array-in-the-given-order)|AC|
+|1603| Easy|[Design Parking System](https://leetcode.com/problems/design-parking-system/)| [C++](https://gist.github.com/huynhthaihoa/6ffcfd23ea69dc2517794bd50c396e20#file-design-parking-system)| AC |
+|1688| Easy|[Count of Matches in Tournament](https://leetcode.com/problems/count-of-matches-in-tournament/)| [C++](https://gist.github.com/huynhthaihoa/6ffcfd23ea69dc2517794bd50c396e20#file-count-of-matches-in-tournament)| AC |
+|1920|Easy|[Build Array from Permutation](https://leetcode.com/problems/build-array-from-permutation/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-build-array-from-permutation)|AC|
+|1929|Easy|[Concatenation of Array](https://leetcode.com/problems/concatenation-of-array/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-concatenation-of-array)|AC|
+|2011|Easy|[Final Value of Variable After Performing Operations](https://leetcode.com/problems/final-value-of-variable-after-performing-operations/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-final-value-of-variable-after-performing-operations)|AC|
+|2079|Medium|[Watering Plants](https://leetcode.com/problems/watering-plants/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-watering-plants)|AC|
+|2149|Medium|[Rearrange Array Elements by Sign](https://leetcode.com/problems/rearrange-array-elements-by-sign/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-rearrange-array-elements-by-sign)|AC|
+|2154|Easy|[Keep Multiplying Found Values by Two](https://leetcode.com/problems/keep-multiplying-found-values-by-two/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-keep-multiplying-found-values-by-two)|AC|
+|2161|Medium|[Partition Array According to Given Pivot](https://leetcode.com/problems/partition-array-according-to-given-pivot/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-partition-array-according-to-given-pivot)|AC|
+|2177| Medium|[Find Three Consecutive Integers That Sum to a Given Number](https://leetcode.com/problems/find-three-consecutive-integers-that-sum-to-a-given-number/)| [C++](https://gist.github.com/huynhthaihoa/6ffcfd23ea69dc2517794bd50c396e20#file-find-three-consecutive-integers-that-sum-to-a-given-number)| AC |
+|2181|Medium|[Merge Nodes in Between Zeros](https://leetcode.com/problems/merge-nodes-in-between-zeros/)|[C++](https://gist.github.com/huynhthaihoa/8f5d846da60506f62da7cf4e9e046031#file-merge-nodes-in-between-zeros)|AC|
+|2221|Medium|[Find Triangular Sum of an Array](https://leetcode.com/problems/find-triangular-sum-of-an-array/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-find-triangular-sum-of-an-array)|AC|
+|2295|Medium|[Replace Elements in an Array](https://leetcode.com/problems/replace-elements-in-an-array/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-replace-elements-in-an-array)|TLE (78/80)|
 
 # Matrix
 ## Full list
