@@ -71,6 +71,16 @@
 | 456|Medium|[132 Pattern](https://leetcode.com/problems/132-pattern/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-132-pattern)|TLE (91/96)|
 | 477|Medium|[Total Hamming Distance](https://leetcode.com/problems/total-hamming-distance/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-total-hamming-distance)|AC|
 | 495|Easy|[Teemo Attacking](https://leetcode.com/problems/teemo-attacking/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-teemo-attacking)|AC|
+| 532|Medium|[K-diff Pairs in an Array](https://leetcode.com/problems/k-diff-pairs-in-an-array/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-k-diff-pairs-in-an-array)|AC|
+| 605|Easy|[Can Place Flowers](https://leetcode.com/problems/can-place-flowers/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-can-place-flowers)|AC|
+| 628|Easy|[Maximum Product of Three Numbers](https://leetcode.com/problems/maximum-product-of-three-numbers/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-maximum-product-of-three-numbers)|AC|
+| 665|Medium|[Non-decreasing Array](https://leetcode.com/problems/non-decreasing-array/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-non-decreasing-array)|AC|
+| 682|Easy|[Baseball Game](https://leetcode.com/problems/baseball-game/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-baseball-game)|AC|
+| 718|Medium|[Maximum Length of Repeated Subarray](https://leetcode.com/problems/maximum-length-of-repeated-subarray/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-maximum-length-of-repeated-subarray)|AC|
+| 733|Easy|[Flood Fill](https://leetcode.com/problems/flood-fill/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-flood-fill)|AC|
+| 735|Medium|[Asteroid Collision](https://leetcode.com/problems/asteroid-collision/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-asteroid-collision)|AC|
+| 739|Medium|[Daily Temperatures](https://leetcode.com/problems/daily-temperatures/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-daily-temperatures)|AC|
+| 744|Easy|[Find Smallest Letter Greater Than Target](https://leetcode.com/problems/find-smallest-letter-greater-than-target/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-find-smallest-letter-greater-than-target)|AC|
 
 # String
 
