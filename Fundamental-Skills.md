@@ -100,6 +100,29 @@
 | 905|Easy|[Sort Array By Parity](https://leetcode.com/problems/sort-array-by-parity/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-sort-array-by-parity)|AC|
 | 916|Medium|[Word Subsets](https://leetcode.com/problems/word-subsets/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-word-subsets)|TLE (45/56)|
 | 931|Medium|[Minimum Falling Path Sum](https://leetcode.com/problems/minimum-falling-path-sum/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-minimum-falling-path-sum)|AC|
+| 941|Easy|[Valid Mountain Array](https://leetcode.com/problems/valid-mountain-array/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-valid-mountain-array)|AC|
+| 950|Medium|[Reveal Cards In Increasing Order](https://leetcode.com/problems/reveal-cards-in-increasing-order/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-reveal-cards-in-increasing-order)|AC|
+| 961|Easy|[N-Repeated Element in Size 2N Array](https://leetcode.com/problems/n-repeated-element-in-size-2n-array/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-n-repeated-element-in-size-2n-array)|AC|
+| 977|Easy|[Squares of a Sorted Array](https://leetcode.com/problems/squares-of-a-sorted-array/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-squares-of-a-sorted-array)|AC|
+| 989|Easy|[Add to Array-Form of Integer](https://leetcode.com/problems/add-to-array-form-of-integer/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-add-to-array-form-of-integer)|AC|
+|1002|Easy|[Find Common Characters](https://leetcode.com/problems/find-common-characters/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-find-common-characters)|AC|
+|1007|Medium|[Minimum Domino Rotations For Equal Row](https://leetcode.com/problems/minimum-domino-rotations-for-equal-row/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-minimum-domino-rotations-for-equal-row)|AC|
+|1010|Medium|[Pairs of Songs With Total Durations Divisible by 60](https://leetcode.com/problems/pairs-of-songs-with-total-durations-divisible-by-60/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-pairs-of-songs-with-total-durations-divisible-by-60)|AC|
+|1037|Easy|[Valid Boomerang](https://leetcode.com/problems/valid-boomerang/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-valid-boomerang)|AC|
+|1048|Medium|[Longest String Chain](https://leetcode.com/problems/longest-string-chain/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-longest-string-chain)|AC|
+|1128|Easy|[Number of Equivalent Domino Pairs](https://leetcode.com/problems/number-of-equivalent-domino-pairs/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-number-of-equivalent-domino-pairs)|AC|
+|1146|Medium|[Snapshot Array](https://leetcode.com/problems/snapshot-array/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-snapshot-array)|AC|
+|1160|Easy|[Find Words That Can Be Formed by Characters](https://leetcode.com/problems/find-words-that-can-be-formed-by-characters/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-find-words-that-can-be-formed-by-characters)|AC|
+|1170|Medium|[Compare Strings by Frequency of the Smallest Character](https://leetcode.com/problems/compare-strings-by-frequency-of-the-smallest-character/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-compare-strings-by-frequency-of-the-smallest-character)|AC|
+|1207|Easy|[Unique Number of Occurrences](https://leetcode.com/problems/unique-number-of-occurrences/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-unique-number-of-occurrences)|AC|
+|1288|Medium|[Remove Covered Intervals](https://leetcode.com/problems/remove-covered-intervals/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-remove-covered-intervals)|AC|
+|1299|Easy|[Replace Elements with Greatest Element on Right Side](https://leetcode.com/problems/replace-elements-with-greatest-element-on-right-side/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-replace-elements-with-greatest-element-on-right-side)|AC|
+|1313|Easy|[Decompress Run-Length Encoded List](https://leetcode.com/problems/decompress-run-length-encoded-list/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-decompress-run-length-encoded-list)|AC|
+|1314|Medium|[Matrix Block Sum](https://leetcode.com/problems/matrix-block-sum/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-matrix-block-sum)|AC|
+|1331|Easy|[Rank Transform of an Array](https://leetcode.com/problems/rank-transform-of-an-array/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-rank-transform-of-an-array)|AC|
+|2079|Medium|[Watering Plants](https://leetcode.com/problems/watering-plants/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-watering-plants)|AC|
+|2202|Medium|[Maximize the Topmost Element After K Moves](https://leetcode.com/problems/maximize-the-topmost-element-after-k-moves/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-maximize-the-topmost-element-after-k-moves)|AC|
+|2273|Easy|[Find Resultant Array After Removing Anagrams](https://leetcode.com/problems/find-resultant-array-after-removing-anagrams/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-find-resultant-array-after-removing-anagrams)|AC|
 
 # String
 
@@ -137,6 +160,7 @@
 |Number|Difficulty|Title|Solution|Status|
 |---|---|---|---|---|
 |2|Medium|[Add Two Numbers](https://leetcode.com/problems/add-two-numbers/)|[C++](https://gist.github.com/huynhthaihoa/8f5d846da60506f62da7cf4e9e046031#file-add-two-numbers)|AC|
+|19|Medium|[Remove Nth Node From End of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list/)|[C++](https://gist.github.com/huynhthaihoa/8f5d846da60506f62da7cf4e9e046031#file-remove-nth-node-from-end-of-list)|AC|
 |21|Easy|[Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/)|[C++](https://gist.github.com/huynhthaihoa/8f5d846da60506f62da7cf4e9e046031#file-merge-two-sorted-lists)|AC|
 |24|Medium|[Swap Nodes in Pairs](https://leetcode.com/problems/swap-nodes-in-pairs/)|[C++](https://gist.github.com/huynhthaihoa/8f5d846da60506f62da7cf4e9e046031#file-swap-nodes-in-pairs)|AC|
 |61|Medium|[Rotate List](https://leetcode.com/problems/rotate-list/)|[C++](https://gist.github.com/huynhthaihoa/8f5d846da60506f62da7cf4e9e046031#file-rotate-list)|AC|
