@@ -76,11 +76,30 @@
 | 628|Easy|[Maximum Product of Three Numbers](https://leetcode.com/problems/maximum-product-of-three-numbers/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-maximum-product-of-three-numbers)|AC|
 | 665|Medium|[Non-decreasing Array](https://leetcode.com/problems/non-decreasing-array/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-non-decreasing-array)|AC|
 | 682|Easy|[Baseball Game](https://leetcode.com/problems/baseball-game/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-baseball-game)|AC|
+| 704|Easy|[Binary Search](https://leetcode.com/problems/binary-search/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-binary-search)|AC|
+| 705|Easy|[Design HashSet](https://leetcode.com/problems/design-hashset/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-design-hashset)|AC|
+| 706|Easy|[Design HashMap](https://leetcode.com/problems/design-hashmap/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-design-hashmap)|AC|
 | 718|Medium|[Maximum Length of Repeated Subarray](https://leetcode.com/problems/maximum-length-of-repeated-subarray/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-maximum-length-of-repeated-subarray)|AC|
 | 733|Easy|[Flood Fill](https://leetcode.com/problems/flood-fill/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-flood-fill)|AC|
 | 735|Medium|[Asteroid Collision](https://leetcode.com/problems/asteroid-collision/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-asteroid-collision)|AC|
 | 739|Medium|[Daily Temperatures](https://leetcode.com/problems/daily-temperatures/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-daily-temperatures)|AC|
 | 744|Easy|[Find Smallest Letter Greater Than Target](https://leetcode.com/problems/find-smallest-letter-greater-than-target/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-find-smallest-letter-greater-than-target)|AC|
+| 804|Easy|[Unique Morse Code Words](https://leetcode.com/problems/unique-morse-code-words/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-unique-morse-code-words)|AC|
+| 807|Medium|[Max Increase to Keep City Skyline](https://leetcode.com/problems/max-increase-to-keep-city-skyline/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-max-increase-to-keep-city-skyline)|AC|
+| 821|Easy|[Shortest Distance to a Character](https://leetcode.com/problems/shortest-distance-to-a-character/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-shortest-distance-to-a-character)|AC|
+| 832|Easy|[Flipping an Image](https://leetcode.com/problems/flipping-an-image/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-flipping-an-image)|AC|
+| 845|Medium|[Longest Mountain in Array](https://leetcode.com/problems/longest-mountain-in-array/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-longest-mountain-in-array)|AC|
+| 848|Medium|[Shifting Letters](https://leetcode.com/problems/shifting-letters/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-shifting-letters)|AC|
+| 849|Medium|[Maximize Distance to Closest Person](https://leetcode.com/problems/maximize-distance-to-closest-person/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-maximize-distance-to-closest-person)|AC|
+| 852|Medium|[Peak Index in a Mountain Array](https://leetcode.com/problems/peak-index-in-a-mountain-array/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-peak-index-in-a-mountain-array)|AC|
+| 867|Easy|[Transpose Matrix](https://leetcode.com/problems/transpose-matrix/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-transpose-matrix)|AC|
+| 871|Hard|[Minimum Number of Refueling Stops](https://leetcode.com/problems/minimum-number-of-refueling-stops/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-minimum-number-of-refueling-stops)|TLE (114/198)|
+| 881|Medium|[Boats to Save People](https://leetcode.com/problems/boats-to-save-people/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-boats-to-save-people)|AC|
+| 890|Medium|[Find and Replace Pattern](https://leetcode.com/problems/find-and-replace-pattern/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-find-and-replace-pattern)|AC|
+| 896|Easy|[Monotonic Array](https://leetcode.com/problems/monotonic-array/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-monotonic-array)|AC|
+| 905|Easy|[Sort Array By Parity](https://leetcode.com/problems/sort-array-by-parity/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-sort-array-by-parity)|AC|
+| 916|Medium|[Word Subsets](https://leetcode.com/problems/word-subsets/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-word-subsets)|TLE (45/56)|
+| 931|Medium|[Minimum Falling Path Sum](https://leetcode.com/problems/minimum-falling-path-sum/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-minimum-falling-path-sum)|AC|
 
 # String
 
