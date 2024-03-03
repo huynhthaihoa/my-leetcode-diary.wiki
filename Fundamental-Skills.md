@@ -46,6 +46,17 @@
 | 162|Medium|[Find Peak Element](https://leetcode.com/problems/find-peak-element/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-find-peak-element)|AC|
 | 167|Medium|[Two Sum II - Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-two-sum-ii-input-array-is-sorted)|AC|
 | 169|Easy|[Majority Element](https://leetcode.com/problems/majority-element/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-majority-element)|AC|
+| 189|Medium|[Rotate Array](https://leetcode.com/problems/rotate-array/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-rotate-array)|AC|
+| 198|Medium|[House Robber](https://leetcode.com/problems/house-robber/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-house-robber)|AC|
+| 215|Medium|[Kth Largest Element in an Array](https://leetcode.com/problems/kth-largest-element-in-an-array/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-kth-largest-element-in-an-array)|AC|
+| 217|Easy|[Contains Duplicate](https://leetcode.com/problems/contains-duplicate/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-contains-duplicate)|AC|
+| 220|Hard|[Contains Duplicate III](https://leetcode.com/problems/contains-duplicate-iii/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-contains-duplicate-iii)|AC|
+| 228|Easy|[Summary Ranges](https://leetcode.com/problems/summary-ranges/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-summary-ranges)|AC|
+| 229|Medium|[Majority Element II](https://leetcode.com/problems/majority-element-ii/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-majority-element-ii)|AC|
+| 238|Medium|[Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-product-of-array-except-self)|AC|
+| 240|Medium|[Search a 2D Matrix II](https://leetcode.com/problems/search-a-2d-matrix-ii/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-search-a-2d-matrix-ii)|AC|
+| 268|Easy|[Missing Number](https://leetcode.com/problems/missing-number/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-missing-number)|AC|
+| 274|Medium|[H-Index](https://leetcode.com/problems/h-index/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-h-index)|AC|
 
 # String
 
