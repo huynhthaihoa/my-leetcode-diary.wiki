@@ -218,6 +218,49 @@ https://leetcode.com/tag/array/
 # Sorting
 
 # Two Pointers
+## Full list
+https://leetcode.com/tag/two-pointers/
+## Problem with solution
+|Number|Difficulty|Title|Solution|Status|
+|---|---|---|---|---|
+|19|Medium|[Remove Nth Node From End of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list/)|[C++](https://gist.github.com/huynhthaihoa/8f5d846da60506f62da7cf4e9e046031#file-remove-nth-node-from-end-of-list)|AC|
+|  26 | Easy  | [Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/)  | [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-two-sum)  | AC |
+| 27  | Easy  | [Remove Element](https://leetcode.com/problems/remove-element/)  | [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-remove-element)  | AC |
+| 28  | Easy  |[Find the Index of the First Occurrence in a String](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/)| [C++](https://gist.github.com/huynhthaihoa/fda17d4b781130e61a5837005e34a7cc#file-find-the-index-of-the-first-occurrence-in-a-string)  | AC |
+|61|Medium|[Rotate List](https://leetcode.com/problems/rotate-list/)|[C++](https://gist.github.com/huynhthaihoa/8f5d846da60506f62da7cf4e9e046031#file-rotate-list)|AC|
+| 75|Medium|[Sort Colors](https://leetcode.com/problems/sort-colors/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-sort-colors)|AC|
+| 80|Medium|[Remove Duplicates from Sorted Array II](https://leetcode.com/problems/remove-duplicates-from-sorted-array-ii/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-remove-duplicates-from-sorted-array-ii)|AC|
+| 88| Easy|[Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-merge-sorted-array)|AC|
+|125| Easy  |[Valid Palindrome](https://leetcode.com/problems/valid-palindrome/)| [C++](https://gist.github.com/huynhthaihoa/fda17d4b781130e61a5837005e34a7cc#file-valid-palindrome)  | AC |
+|151|Medium|[Reverse Words in a String](https://leetcode.com/problems/reverse-words-in-a-string/)| [C++](https://gist.github.com/huynhthaihoa/fda17d4b781130e61a5837005e34a7cc#file-reverse-words-in-a-string)  | AC |
+|165|Medium|[Compare Version Numbers](https://leetcode.com/problems/compare-version-numbers/)| [C++](https://gist.github.com/huynhthaihoa/fda17d4b781130e61a5837005e34a7cc#file-compare-version-numbers)  | AC |
+| 167|Medium|[Two Sum II - Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-two-sum-ii-input-array-is-sorted)|AC|
+| 189|Medium|[Rotate Array](https://leetcode.com/problems/rotate-array/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-rotate-array)|AC|
+| 283|Easy|[Move Zeroes](https://leetcode.com/problems/move-zeroes/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-move-zeroes)|AC|
+| 287|Medium|[Find the Duplicate Number](https://leetcode.com/problems/find-the-duplicate-number/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-find-the-duplicate-number)|AC|
+|344|Easy|[Reverse String](https://leetcode.com/problems/reverse-string/)| [C++](https://gist.github.com/huynhthaihoa/fda17d4b781130e61a5837005e34a7cc#file-reverse-string)  | AC |
+|345|Easy|[Reverse Vowels of a String](https://leetcode.com/problems/reverse-vowels-of-a-string/)| [C++](https://gist.github.com/huynhthaihoa/fda17d4b781130e61a5837005e34a7cc#file-reverse-vowels-of-a-string)  | AC |
+|443|Medium|[String Compression](https://leetcode.com/problems/string-compression/)| [C++](https://gist.github.com/huynhthaihoa/fda17d4b781130e61a5837005e34a7cc#file-string-compression)  | AC |
+| 532|Medium|[K-diff Pairs in an Array](https://leetcode.com/problems/k-diff-pairs-in-an-array/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-k-diff-pairs-in-an-array)|AC|
+|557|Easy|[Reverse Words in a String III](https://leetcode.com/problems/reverse-words-in-a-string-iii/)| [C++](https://gist.github.com/huynhthaihoa/fda17d4b781130e61a5837005e34a7cc#file-reverse-words-in-a-string-iii)  | AC |
+|763|Medium|[Partition Labels](https://leetcode.com/problems/partition-labels/)| [C++](https://gist.github.com/huynhthaihoa/fda17d4b781130e61a5837005e34a7cc#file-partition-labels)  | AC |
+| 821|Easy|[Shortest Distance to a Character](https://leetcode.com/problems/shortest-distance-to-a-character/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-shortest-distance-to-a-character)|AC|
+| 832|Easy|[Flipping an Image](https://leetcode.com/problems/flipping-an-image/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-flipping-an-image)|AC|
+|844|Easy|[Backspace String Compare](https://leetcode.com/problems/backspace-string-compare/)|[C++](https://gist.github.com/huynhthaihoa/e69a7cea261519ad390b65455a3c16fd#file-backspace-string-compare)|AC|
+| 845|Medium|[Longest Mountain in Array](https://leetcode.com/problems/longest-mountain-in-array/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-longest-mountain-in-array)|AC|
+| 881|Medium|[Boats to Save People](https://leetcode.com/problems/boats-to-save-people/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-boats-to-save-people)|AC|
+| 905|Easy|[Sort Array By Parity](https://leetcode.com/problems/sort-array-by-parity/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-sort-array-by-parity)|AC|
+| 977|Easy|[Squares of a Sorted Array](https://leetcode.com/problems/squares-of-a-sorted-array/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-squares-of-a-sorted-array)|AC|
+|1048|Medium|[Longest String Chain](https://leetcode.com/problems/longest-string-chain/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-longest-string-chain)|AC|
+|1346|Easy|[Check If N and Its Double Exist](https://leetcode.com/problems/check-if-n-and-its-double-exist/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-check-if-n-and-its-double-exist)|AC|
+|1508|Medium|[Range Sum of Sorted Subarray Sums](https://leetcode.com/problems/range-sum-of-sorted-subarray-sums/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-range-sum-of-sorted-subarray-sums)|AC|
+|1679|Medium|[Max Number of K-Sum Pairs](https://leetcode.com/problems/max-number-of-k-sum-pairs/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-max-number-of-k-sum-pairs)|AC|
+|1768|Easy|[Merge Strings Alternately](https://leetcode.com/problems/merge-strings-alternately/)| [C++](https://gist.github.com/huynhthaihoa/fda17d4b781130e61a5837005e34a7cc#file-merge-strings-alternately)|AC|
+|2108|Easy|[Find First Palindromic String in the Array](https://leetcode.com/problems/find-first-palindromic-string-in-the-array/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-find-first-palindromic-string-in-the-array)|AC|
+|2149|Medium|[Rearrange Array Elements by Sign](https://leetcode.com/problems/rearrange-array-elements-by-sign/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-rearrange-array-elements-by-sign)|AC|
+|2161|Medium|[Partition Array According to Given Pivot](https://leetcode.com/problems/partition-array-according-to-given-pivot/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-partition-array-according-to-given-pivot)|AC|
+|2300|Medium|[Successful Pairs of Spells and Potions](https://leetcode.com/problems/successful-pairs-of-spells-and-potions/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-successful-pairs-of-spells-and-potions)|AC|
+|2903|Easy|[Find Indices With Index and Value Difference I](https://leetcode.com/problems/find-indices-with-index-and-value-difference-i/)| [C++](https://gist.github.com/huynhthaihoa/367bb02ea0105c924c9c2a2ddeab47ff#file-find-indices-with-index-and-value-difference-i)|AC|
 
 # Simulation
 ## Full list
