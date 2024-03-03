@@ -57,6 +57,20 @@
 | 240|Medium|[Search a 2D Matrix II](https://leetcode.com/problems/search-a-2d-matrix-ii/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-search-a-2d-matrix-ii)|AC|
 | 268|Easy|[Missing Number](https://leetcode.com/problems/missing-number/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-missing-number)|AC|
 | 274|Medium|[H-Index](https://leetcode.com/problems/h-index/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-h-index)|AC|
+| 283|Easy|[Move Zeroes](https://leetcode.com/problems/move-zeroes/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-move-zeroes)|AC|
+| 287|Medium|[Find the Duplicate Number](https://leetcode.com/problems/find-the-duplicate-number/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-find-the-duplicate-number)|AC|
+| 289|Medium|[Game of Life](https://leetcode.com/problems/game-of-life/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-game-of-life)|AC|
+| 304|Medium|[Range Sum Query 2D - Immutable](https://leetcode.com/problems/range-sum-query-2d-immutable/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-range-sum-query-2d-immutable)|TLE (17/24)|
+| 312|Hard|[Burst Balloons](https://leetcode.com/problems/burst-balloons/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-burst-balloons)|TLE (24/70)|
+| 334|Medium|[Increasing Triplet Subsequence](https://leetcode.com/problems/increasing-triplet-subsequence/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-increasing-triplet-subsequence)|TLE (76/79)|
+| 347|Medium|[Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-top-k-frequent-elements)|AC|
+| 414|Easy|[Third Maximum Number](https://leetcode.com/problems/third-maximum-number/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-third-maximum-number)|AC|
+| 442|Medium|[Find All Duplicates in an Array](https://leetcode.com/problems/find-all-duplicates-in-an-array/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-find-all-duplicates-in-an-array)|AC|
+| 448|Easy|[Find All Numbers Disappeared in an Array](https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-find-all-numbers-disappeared-in-an-array)|AC|
+| 452|Medium|[Minimum Number of Arrows to Burst Balloons](https://leetcode.com/problems/minimum-number-of-arrows-to-burst-balloons/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-minimum-number-of-arrows-to-burst-balloons)|AC|
+| 456|Medium|[132 Pattern](https://leetcode.com/problems/132-pattern/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-132-pattern)|TLE (91/96)|
+| 477|Medium|[Total Hamming Distance](https://leetcode.com/problems/total-hamming-distance/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-total-hamming-distance)|AC|
+| 495|Easy|[Teemo Attacking](https://leetcode.com/problems/teemo-attacking/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-teemo-attacking)|AC|
 
 # String
 
