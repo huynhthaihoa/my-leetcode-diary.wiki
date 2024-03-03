@@ -183,9 +183,18 @@
 |2154|Easy|[Keep Multiplying Found Values by Two](https://leetcode.com/problems/keep-multiplying-found-values-by-two/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-keep-multiplying-found-values-by-two)|AC|
 |2161|Medium|[Partition Array According to Given Pivot](https://leetcode.com/problems/partition-array-according-to-given-pivot/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-partition-array-according-to-given-pivot)|AC|
 |2166|Medium|[Design Bitset](https://leetcode.com/problems/design-bitset/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-design-bitset)|TLE (44/48)|
-
+|2195|Medium|[Append K Integers With Minimal Sum](https://leetcode.com/problems/append-k-integers-with-minimal-sum/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-append-k-integers-with-minimal-sum)|AC|
 |2202|Medium|[Maximize the Topmost Element After K Moves](https://leetcode.com/problems/maximize-the-topmost-element-after-k-moves/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-maximize-the-topmost-element-after-k-moves)|AC|
+|2221|Medium|[Find Triangular Sum of an Array](https://leetcode.com/problems/find-triangular-sum-of-an-array/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-find-triangular-sum-of-an-array)|AC|
+|2244|Medium|[Minimum Rounds to Complete All Tasks](https://leetcode.com/problems/minimum-rounds-to-complete-all-tasks/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-minimum-rounds-to-complete-all-tasks)|AC|
+|2260|Medium|[Minimum Consecutive Cards to Pick Up](https://leetcode.com/problems/minimum-consecutive-cards-to-pick-up/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-minimum-consecutive-cards-to-pick-up)|AC|
 |2273|Easy|[Find Resultant Array After Removing Anagrams](https://leetcode.com/problems/find-resultant-array-after-removing-anagrams/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-find-resultant-array-after-removing-anagrams)|AC|
+|2274|Medium|[Maximum Consecutive Floors Without Special Floors](https://leetcode.com/problems/maximum-consecutive-floors-without-special-floors/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-maximum-consecutive-floors-without-special-floors)|AC|
+|2279|Medium|[Maximum Bags With Full Capacity of Rocks](https://leetcode.com/problems/maximum-bags-with-full-capacity-of-rocks/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-maximum-bags-with-full-capacity-of-rocks)|AC|
+|2284|Medium|[Sender With Largest Word Count](https://leetcode.com/problems/sender-with-largest-word-count/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-sender-with-largest-word-count)|AC|
+|2289|Medium|[Steps to Make Array Non-decreasing](https://leetcode.com/problems/steps-to-make-array-non-decreasing/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-steps-to-make-array-non-decreasing)|TLE (79/86)|
+|2295|Medium|[Replace Elements in an Array](https://leetcode.com/problems/replace-elements-in-an-array/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-replace-elements-in-an-array)|TLE (78/80)|
+|2300|Medium|[Successful Pairs of Spells and Potions](https://leetcode.com/problems/successful-pairs-of-spells-and-potions/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-successful-pairs-of-spells-and-potions)|AC|
 
 # String
 
