@@ -69,6 +69,8 @@ https://leetcode.com/tag/backtracking/
 |---|---|---|---|---|
 |17|Medium|[Letter Combinations of a Phone Number](https://leetcode.com/problems/letter-combinations-of-a-phone-number/)|[C++](https://gist.github.com/huynhthaihoa/f63134af871834934d80a0bbebaf104c#file-letter-combinations-of-a-phone-number)|AC|
 |39|Medium|[Combination Sum](https://leetcode.com/problems/combination-sum/)|[C++](https://gist.github.com/huynhthaihoa/f63134af871834934d80a0bbebaf104c#file-combination-sum)|AC|
+| 46| Medium|[Permutations](https://leetcode.com/problems/permutations/)| [C++](https://gist.github.com/huynhthaihoa/367bb02ea0105c924c9c2a2ddeab47ff#file-permutations)| AC |
+| 47| Medium|[Permutations II](https://leetcode.com/problems/permutations-ii/)| [C++](https://gist.github.com/huynhthaihoa/367bb02ea0105c924c9c2a2ddeab47ff#file-permutations-ii)| AC |
 |78|Medium|[Subsets](https://leetcode.com/problems/subsets/)|[C++](https://gist.github.com/huynhthaihoa/f63134af871834934d80a0bbebaf104c#file-subsets)|AC|
 |90|Medium|[Subsets II](https://leetcode.com/problems/subsets-ii/)|[C++](https://gist.github.com/huynhthaihoa/f63134af871834934d80a0bbebaf104c#file-subsets-ii)|AC|
 |357|Medium|[Count Numbers with Unique Digits](https://leetcode.com/problems/count-numbers-with-unique-digits/)|[C++](https://gist.github.com/huynhthaihoa/f63134af871834934d80a0bbebaf104c#file-count-numbers-with-unique-digits)|AC|
