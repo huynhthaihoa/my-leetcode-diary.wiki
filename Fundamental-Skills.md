@@ -213,6 +213,7 @@ https://leetcode.com/tag/array/
 |2909|Medium|[Minimum Sum of Mountain Triplets II](https://leetcode.com/problems/minimum-sum-of-mountain-triplets-ii/)| [C++](https://gist.github.com/huynhthaihoa/367bb02ea0105c924c9c2a2ddeab47ff#file-minimum-sum-of-mountain-triplets-ii)|TLE (782/788)|
 |2933|Medium|[High-Access Employees](https://leetcode.com/problems/high-access-employees/)| [C++](https://gist.github.com/huynhthaihoa/367bb02ea0105c924c9c2a2ddeab47ff#file-high-access-employees)|AC|
 |2962|Medium|[Count Subarrays Where Max Element Appears at Least K Times](https://leetcode.com/problems/count-subarrays-where-max-element-appears-at-least-k-times/)| [C++](https://gist.github.com/huynhthaihoa/367bb02ea0105c924c9c2a2ddeab47ff#file-count-subarrays-where-max-element-appears-at-least-k-times)|AC|
+|3005|Easy|[Count Elements With Maximum Frequency](https://leetcode.com/problems/count-elements-with-maximum-frequency/)| [C++](https://gist.github.com/huynhthaihoa/367bb02ea0105c924c9c2a2ddeab47ff#file-count-elements-with-maximum-frequency)|AC|
 |3034|Medium|[Number of Subarrays That Match a Pattern I](https://leetcode.com/problems/number-of-subarrays-that-match-a-pattern-i/)| [C++](https://gist.github.com/huynhthaihoa/367bb02ea0105c924c9c2a2ddeab47ff#file-number-of-subarrays-that-match-a-pattern-i)|AC|
 
 # String
