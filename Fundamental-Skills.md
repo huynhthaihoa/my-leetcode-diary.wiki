@@ -22,6 +22,8 @@ https://leetcode.com/tag/array/
 | 35 | Easy | [Search Insert Position](https://leetcode.com/problems/search-insert-position/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-search-insert-position)  | AC |
 | 39 | Medium | [Combination Sum](https://leetcode.com/problems/combination-sum/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-combination-sum)| AC |
 | 41| Hard| [First Missing Positive](https://leetcode.com/problems/first-missing-positive/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-first-missing-positive)| AC |
+| 46| Medium|[Permutations](https://leetcode.com/problems/permutations/)| [C++](https://gist.github.com/huynhthaihoa/367bb02ea0105c924c9c2a2ddeab47ff#file-permutations)| AC |
+| 47| Medium|[Permutations II](https://leetcode.com/problems/permutations-ii/)| [C++](https://gist.github.com/huynhthaihoa/367bb02ea0105c924c9c2a2ddeab47ff#file-permutations-ii)| AC |
 | 48| Medium| [Rotate Image](https://leetcode.com/problems/rotate-image/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-rotate-image)| AC |
 | 49| Medium| [Group Anagrams](https://leetcode.com/problems/group-anagrams/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-group-anagrams)| AC |
 | 53| Medium| [Maximum Subarray](https://leetcode.com/problems/maximum-subarray/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-maximum-subarray)| AC |
