@@ -69,6 +69,7 @@ https://leetcode.com/tag/array/
 | 312|Hard|[Burst Balloons](https://leetcode.com/problems/burst-balloons/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-burst-balloons)|TLE (24/70)|
 | 334|Medium|[Increasing Triplet Subsequence](https://leetcode.com/problems/increasing-triplet-subsequence/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-increasing-triplet-subsequence)|TLE (76/79)|
 | 347|Medium|[Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-top-k-frequent-elements)|AC|
+| 349|Easy|[Intersection of Two Arrays](https://leetcode.com/problems/intersection-of-two-arrays/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-intersection-of-two-arrays)|AC|
 | 414|Easy|[Third Maximum Number](https://leetcode.com/problems/third-maximum-number/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-third-maximum-number)|AC|
 | 442|Medium|[Find All Duplicates in an Array](https://leetcode.com/problems/find-all-duplicates-in-an-array/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-find-all-duplicates-in-an-array)|AC|
 | 448|Easy|[Find All Numbers Disappeared in an Array](https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-find-all-numbers-disappeared-in-an-array)|AC|
@@ -220,6 +221,12 @@ https://leetcode.com/tag/array/
 # String
 
 # Sorting
+## Full list
+https://leetcode.com/tag/sorting/
+## Problem with solution
+|Number|Difficulty|Title|Solution|Status|
+|---|---|---|---|---|
+| 349|Easy|[Intersection of Two Arrays](https://leetcode.com/problems/intersection-of-two-arrays/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-intersection-of-two-arrays)|AC|
 
 # Two Pointers
 ## Full list
@@ -244,6 +251,7 @@ https://leetcode.com/tag/two-pointers/
 | 287|Medium|[Find the Duplicate Number](https://leetcode.com/problems/find-the-duplicate-number/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-find-the-duplicate-number)|AC|
 |344|Easy|[Reverse String](https://leetcode.com/problems/reverse-string/)| [C++](https://gist.github.com/huynhthaihoa/fda17d4b781130e61a5837005e34a7cc#file-reverse-string)  | AC |
 |345|Easy|[Reverse Vowels of a String](https://leetcode.com/problems/reverse-vowels-of-a-string/)| [C++](https://gist.github.com/huynhthaihoa/fda17d4b781130e61a5837005e34a7cc#file-reverse-vowels-of-a-string)  | AC |
+| 349|Easy|[Intersection of Two Arrays](https://leetcode.com/problems/intersection-of-two-arrays/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-intersection-of-two-arrays)|AC|
 |443|Medium|[String Compression](https://leetcode.com/problems/string-compression/)| [C++](https://gist.github.com/huynhthaihoa/fda17d4b781130e61a5837005e34a7cc#file-string-compression)  | AC |
 | 532|Medium|[K-diff Pairs in an Array](https://leetcode.com/problems/k-diff-pairs-in-an-array/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-k-diff-pairs-in-an-array)|AC|
 |557|Easy|[Reverse Words in a String III](https://leetcode.com/problems/reverse-words-in-a-string-iii/)| [C++](https://gist.github.com/huynhthaihoa/fda17d4b781130e61a5837005e34a7cc#file-reverse-words-in-a-string-iii)  | AC |
