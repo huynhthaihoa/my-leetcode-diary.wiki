@@ -264,6 +264,7 @@ https://leetcode.com/tag/two-pointers/
 |2149|Medium|[Rearrange Array Elements by Sign](https://leetcode.com/problems/rearrange-array-elements-by-sign/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-rearrange-array-elements-by-sign)|AC|
 |2161|Medium|[Partition Array According to Given Pivot](https://leetcode.com/problems/partition-array-according-to-given-pivot/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-partition-array-according-to-given-pivot)|AC|
 |2300|Medium|[Successful Pairs of Spells and Potions](https://leetcode.com/problems/successful-pairs-of-spells-and-potions/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-successful-pairs-of-spells-and-potions)|AC|
+|2540|Easy|[Minimum Common Value](https://leetcode.com/problems/minimum-common-value/)| [C++](https://gist.github.com/huynhthaihoa/367bb02ea0105c924c9c2a2ddeab47ff#file-minimum-common-value)|AC|
 |2903|Easy|[Find Indices With Index and Value Difference I](https://leetcode.com/problems/find-indices-with-index-and-value-difference-i/)| [C++](https://gist.github.com/huynhthaihoa/367bb02ea0105c924c9c2a2ddeab47ff#file-find-indices-with-index-and-value-difference-i)|AC|
 
 # Simulation
