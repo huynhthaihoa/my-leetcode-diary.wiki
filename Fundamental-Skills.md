@@ -219,6 +219,12 @@ https://leetcode.com/tag/array/
 |3034|Medium|[Number of Subarrays That Match a Pattern I](https://leetcode.com/problems/number-of-subarrays-that-match-a-pattern-i/)| [C++](https://gist.github.com/huynhthaihoa/367bb02ea0105c924c9c2a2ddeab47ff#file-number-of-subarrays-that-match-a-pattern-i)|AC|
 
 # String
+## Full list
+https://leetcode.com/tag/string/
+## Problem with solution
+|Number|Difficulty|Title|Solution|Status|
+|---|---|---|---|---|
+|791|Medium|[Custom Sort String](https://leetcode.com/problems/custom-sort-string/)| [C++](https://gist.github.com/huynhthaihoa/382d5cd264fac4cd4bf0ac5a51b24991#file-custom-sort-string)|AC|
 
 # Sorting
 ## Full list
@@ -227,6 +233,7 @@ https://leetcode.com/tag/sorting/
 |Number|Difficulty|Title|Solution|Status|
 |---|---|---|---|---|
 | 349|Easy|[Intersection of Two Arrays](https://leetcode.com/problems/intersection-of-two-arrays/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-intersection-of-two-arrays)|AC|
+|791|Medium|[Custom Sort String](https://leetcode.com/problems/custom-sort-string/)| [C++](https://gist.github.com/huynhthaihoa/382d5cd264fac4cd4bf0ac5a51b24991#file-custom-sort-string)|AC|
 
 # Two Pointers
 ## Full list
