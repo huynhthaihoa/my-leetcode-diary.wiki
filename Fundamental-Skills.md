@@ -105,6 +105,7 @@ https://leetcode.com/tag/array/
 | 896|Easy|[Monotonic Array](https://leetcode.com/problems/monotonic-array/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-monotonic-array)|AC|
 | 905|Easy|[Sort Array By Parity](https://leetcode.com/problems/sort-array-by-parity/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-sort-array-by-parity)|AC|
 | 916|Medium|[Word Subsets](https://leetcode.com/problems/word-subsets/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-word-subsets)|TLE (45/56)|
+| 930|Medium|[Binary Subarrays With Sum](https://leetcode.com/problems/binary-subarrays-with-sum/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-binary-subarrays-with-sum)|AC|
 | 931|Medium|[Minimum Falling Path Sum](https://leetcode.com/problems/minimum-falling-path-sum/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-minimum-falling-path-sum)|AC|
 | 941|Easy|[Valid Mountain Array](https://leetcode.com/problems/valid-mountain-array/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-valid-mountain-array)|AC|
 | 950|Medium|[Reveal Cards In Increasing Order](https://leetcode.com/problems/reveal-cards-in-increasing-order/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-reveal-cards-in-increasing-order)|AC|
