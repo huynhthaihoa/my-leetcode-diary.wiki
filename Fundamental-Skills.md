@@ -357,8 +357,6 @@ https://leetcode.com/tag/stack/
 ## Problem with solution
 |Number|Difficulty|Title|Solution|Status|
 |---|---|---|---|---|
-|Number|Difficulty|Title|Solution|Status|
-|---|---|---|---|---|
 |20|Easy|[Valid Parentheses](https://leetcode.com/problems/valid-parentheses/)|[C++](https://gist.github.com/huynhthaihoa/e69a7cea261519ad390b65455a3c16fd#file-valid-parentheses)|AC|
 |84|Hard|[Largest Rectangle in Histogram](https://leetcode.com/problems/largest-rectangle-in-histogram/)|[C++](https://gist.github.com/huynhthaihoa/e69a7cea261519ad390b65455a3c16fd#file-largest-rectangle-in-histogram)|TLE (87/96)|
 |155|Medium|[Min Stack](https://leetcode.com/problems/min-stack/)|[C++](https://gist.github.com/huynhthaihoa/e69a7cea261519ad390b65455a3c16fd#file-min-stack)|AC|
