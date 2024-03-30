@@ -85,6 +85,7 @@ https://leetcode.com/tag/array/
 | 704|Easy|[Binary Search](https://leetcode.com/problems/binary-search/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-binary-search)|AC|
 | 705|Easy|[Design HashSet](https://leetcode.com/problems/design-hashset/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-design-hashset)|AC|
 | 706|Easy|[Design HashMap](https://leetcode.com/problems/design-hashmap/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-design-hashmap)|AC|
+| 713|Medium|[Subarray Product Less Than K](https://leetcode.com/problems/subarray-product-less-than-k/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-subarray-product-less-than-k)|AC|
 | 718|Medium|[Maximum Length of Repeated Subarray](https://leetcode.com/problems/maximum-length-of-repeated-subarray/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-maximum-length-of-repeated-subarray)|AC|
 | 733|Easy|[Flood Fill](https://leetcode.com/problems/flood-fill/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-flood-fill)|AC|
 | 735|Medium|[Asteroid Collision](https://leetcode.com/problems/asteroid-collision/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-asteroid-collision)|AC|
