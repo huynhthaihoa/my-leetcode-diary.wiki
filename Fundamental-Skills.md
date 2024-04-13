@@ -322,6 +322,7 @@ https://leetcode.com/tag/simulation/
 |2181|Medium|[Merge Nodes in Between Zeros](https://leetcode.com/problems/merge-nodes-in-between-zeros/)|[C++](https://gist.github.com/huynhthaihoa/8f5d846da60506f62da7cf4e9e046031#file-merge-nodes-in-between-zeros)|AC|
 |2221|Medium|[Find Triangular Sum of an Array](https://leetcode.com/problems/find-triangular-sum-of-an-array/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-find-triangular-sum-of-an-array)|AC|
 |2295|Medium|[Replace Elements in an Array](https://leetcode.com/problems/replace-elements-in-an-array/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-replace-elements-in-an-array)|TLE (78/80)|
+|3100|Medium|[Water Bottles II](https://leetcode.com/problems/water-bottles-ii/)| [C++](https://gist.github.com/huynhthaihoa/6ffcfd23ea69dc2517794bd50c396e20#file-water-bottles-ii)|AC|
 
 # Matrix
 ## Full list
