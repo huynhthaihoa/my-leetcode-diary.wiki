@@ -11,7 +11,7 @@
 # Dynamic Programming
 ## Full list
 https://leetcode.com/tag/dynamic-programming/
-## Problem with solution
+## My solutions
 |Number|Difficulty|Title|Solution|Status|
 |---|---|---|---|---|
 |5|Medium|[Longest Palindromic Substring](https://leetcode.com/problems/longest-palindromic-substring/)|[C++](https://gist.github.com/huynhthaihoa/72e9e379d75dbff5615d22bc5a24ed15#file-longest-palindromic-substring)|AC|
@@ -50,7 +50,7 @@ https://leetcode.com/tag/dynamic-programming/
 # Divide and Conquer
 ## Full list
 https://leetcode.com/tag/divide-and-conquer/
-## Problem with solution
+## My solutions
 |Number|Difficulty|Title|Solution|Status|
 |---|---|---|---|---|
 |53|Medium|[Maximum Subarray](https://leetcode.com/problems/maximum-subarray/)|[C++](https://gist.github.com/huynhthaihoa/11055aa4c751f431482267eeb39e6dd1#file-maximum-subarray)|AC|
@@ -64,7 +64,7 @@ https://leetcode.com/tag/divide-and-conquer/
 # Backtracking
 ## Full list
 https://leetcode.com/tag/backtracking/
-## Problem with solution
+## My solutions
 |Number|Difficulty|Title|Solution|Status|
 |---|---|---|---|---|
 |17|Medium|[Letter Combinations of a Phone Number](https://leetcode.com/problems/letter-combinations-of-a-phone-number/)|[C++](https://gist.github.com/huynhthaihoa/f63134af871834934d80a0bbebaf104c#file-letter-combinations-of-a-phone-number)|AC|
@@ -79,7 +79,7 @@ https://leetcode.com/tag/backtracking/
 # Rolling Hash
 ## Full list
 https://leetcode.com/tag/rolling-hash/
-## Problem with solution
+## My solutions
 |Number|Difficulty|Title|Solution|Status|
 |---|---|---|---|---|
 |187|Medium|[Repeated DNA Sequences](https://leetcode.com/problems/repeated-dna-sequences/)|[C++](https://gist.github.com/huynhthaihoa/869432814564558551eb3bf6600ed025#file-repeated-dna-sequences)|AC|
@@ -90,7 +90,7 @@ https://leetcode.com/tag/rolling-hash/
 # Data Stream
 ## Full list
 https://leetcode.com/tag/data-stream/
-## Problem with solution
+## My solutions
 |Number|Difficulty|Title|Solution|Status|
 |---|---|---|---|---|
 |703|Easy|[Kth Largest Element in a Stream](https://leetcode.com/problems/kth-largest-element-in-a-stream/)|[C++](https://gist.github.com/huynhthaihoa/33a474cee56632ab8a81d8655aaac8d6#file-kth-largest-element-in-a-stream)|AC|
@@ -101,7 +101,7 @@ https://leetcode.com/tag/data-stream/
 # Trie
 ## Full list
 https://leetcode.com/tag/trie/
-## Problem with solution
+## My solutions
 |Number|Difficulty|Title|Solution|Status|
 |---|---|---|---|---|
 | 14  | Easy  | [Longest Common Prefix](https://leetcode.com/problems/longest-common-prefix/)  | [C++](https://gist.github.com/huynhthaihoa/c0270279f801ae5e608be42004676a9c#file-longest-common-prefix)  | AC  |
@@ -112,7 +112,7 @@ https://leetcode.com/tag/trie/
 # Quickselect
 ## Full list
 https://leetcode.com/tag/quickselect/
-## Problem with solution
+## My solutions
 |Number|Difficulty|Title|Solution|Status|
 |---|---|---|---|---|
 | 215| Medium  |[Kth Largest Element in an Array](https://leetcode.com/problems/kth-largest-element-in-an-array/)| [C++](https://gist.github.com/huynhthaihoa/d00cd29fffe596e5892091fc6c5114f4#file-kth-largest-element-in-an-array)| AC  |
@@ -121,7 +121,7 @@ https://leetcode.com/tag/quickselect/
 # Union Find
 ## Full list
 https://leetcode.com/tag/union-find/
-## Problem with solution
+## My solutions
 |Number|Difficulty|Title|Solution|Status|
 |---|---|---|---|---|
 | 128  | Medium  |[Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/)| [C++](https://gist.github.com/huynhthaihoa/2f14cad905b64e2eb9ddfd5204afaa4c#file-longest-consecutive-sequence)| AC  |
