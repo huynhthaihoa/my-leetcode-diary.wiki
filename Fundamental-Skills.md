@@ -11,7 +11,7 @@
 # Array
 ## Full list
 https://leetcode.com/tag/array/
-## Problem with solution
+## My solutions
 |Number|Difficulty|Title|Solution|Status|
 |---|---|---|---|---|
 | 1  | Easy  | [Two Sum](https://leetcode.com/problems/two-sum/)  |  [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-two-sum) | AC |
@@ -237,7 +237,7 @@ https://leetcode.com/tag/string/
 # Sorting
 ## Full list
 https://leetcode.com/tag/sorting/
-## Problem with solution
+## My solutions
 |Number|Difficulty|Title|Solution|Status|
 |---|---|---|---|---|
 | 349|Easy|[Intersection of Two Arrays](https://leetcode.com/problems/intersection-of-two-arrays/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-intersection-of-two-arrays)|AC|
@@ -246,7 +246,7 @@ https://leetcode.com/tag/sorting/
 # Two Pointers
 ## Full list
 https://leetcode.com/tag/two-pointers/
-## Problem with solution
+## My solutions
 |Number|Difficulty|Title|Solution|Status|
 |---|---|---|---|---|
 |19|Medium|[Remove Nth Node From End of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list/)|[C++](https://gist.github.com/huynhthaihoa/8f5d846da60506f62da7cf4e9e046031#file-remove-nth-node-from-end-of-list)|AC|
@@ -293,7 +293,7 @@ https://leetcode.com/tag/two-pointers/
 # Simulation
 ## Full list
 https://leetcode.com/tag/simulation/
-## Problem with solution
+## My solutions
 |Number|Difficulty|Title|Solution|Status|
 |---|---|---|---|---|
 | 54| Medium|[Spiral Matrix](https://leetcode.com/problems/spiral-matrix/)|[C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-spiral-matrix)| AC |
@@ -332,7 +332,7 @@ https://leetcode.com/tag/simulation/
 # Matrix
 ## Full list
 https://leetcode.com/tag/matrix/
-## Problem with solution
+## My solutions
 |Number|Difficulty|Title|Solution|Status|
 |---|---|---|---|---|
 | 48| Medium| [Rotate Image](https://leetcode.com/problems/rotate-image/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-rotate-image)| AC |
@@ -364,7 +364,7 @@ https://leetcode.com/tag/matrix/
 # Stack
 ## Full list
 https://leetcode.com/tag/stack/
-## Problem with solution
+## My solutions
 |Number|Difficulty|Title|Solution|Status|
 |---|---|---|---|---|
 |20|Easy|[Valid Parentheses](https://leetcode.com/problems/valid-parentheses/)|[C++](https://gist.github.com/huynhthaihoa/e69a7cea261519ad390b65455a3c16fd#file-valid-parentheses)|AC|
@@ -389,7 +389,7 @@ https://leetcode.com/tag/stack/
 # Linked List
 ## Full list
 https://leetcode.com/tag/linked-list/
-## Problem with solution
+## My solutions
 |Number|Difficulty|Title|Solution|Status|
 |---|---|---|---|---|
 |2|Medium|[Add Two Numbers](https://leetcode.com/problems/add-two-numbers/)|[C++](https://gist.github.com/huynhthaihoa/8f5d846da60506f62da7cf4e9e046031#file-add-two-numbers)|AC|
