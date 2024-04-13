@@ -221,6 +221,7 @@ https://leetcode.com/tag/array/
 |3005|Easy|[Count Elements With Maximum Frequency](https://leetcode.com/problems/count-elements-with-maximum-frequency/)| [C++](https://gist.github.com/huynhthaihoa/367bb02ea0105c924c9c2a2ddeab47ff#file-count-elements-with-maximum-frequency)|AC|
 |3034|Medium|[Number of Subarrays That Match a Pattern I](https://leetcode.com/problems/number-of-subarrays-that-match-a-pattern-i/)| [C++](https://gist.github.com/huynhthaihoa/367bb02ea0105c924c9c2a2ddeab47ff#file-number-of-subarrays-that-match-a-pattern-i)|AC|
 |3092|Medium|[Most Frequent IDs](https://leetcode.com/problems/most-frequent-ids/)| [C++](https://gist.github.com/huynhthaihoa/367bb02ea0105c924c9c2a2ddeab47ff#file-most-frequent-ids)|AC|
+|3101|Medium|[Count Alternating Subarrays](https://leetcode.com/problems/count-alternating-subarrays/)| [C++](https://gist.github.com/huynhthaihoa/367bb02ea0105c924c9c2a2ddeab47ff#file-count-alternating-subarrays)|AC|
 
 # String
 ## Full list
@@ -308,6 +309,7 @@ https://leetcode.com/tag/simulation/
 |1103| Easy|[Distribute Candies to People](https://leetcode.com/problems/distribute-candies-to-people/)| [C++](https://gist.github.com/huynhthaihoa/6ffcfd23ea69dc2517794bd50c396e20#file-distribute-candies-to-people)| AC |
 |1260|Easy|[Shift 2D Grid](https://leetcode.com/problems/shift-2d-grid/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-shift-2d-grid)|AC|
 |1389|Easy|[Create Target Array in the Given Order](https://leetcode.com/problems/create-target-array-in-the-given-order/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-create-target-array-in-the-given-order)|AC|
+|1518|Easy|[Water Bottles](https://leetcode.com/problems/water-bottles/)| [C++](https://gist.github.com/huynhthaihoa/6ffcfd23ea69dc2517794bd50c396e20#file-water-bottles)|AC|
 |1603| Easy|[Design Parking System](https://leetcode.com/problems/design-parking-system/)| [C++](https://gist.github.com/huynhthaihoa/6ffcfd23ea69dc2517794bd50c396e20#file-design-parking-system)| AC |
 |1688| Easy|[Count of Matches in Tournament](https://leetcode.com/problems/count-of-matches-in-tournament/)| [C++](https://gist.github.com/huynhthaihoa/6ffcfd23ea69dc2517794bd50c396e20#file-count-of-matches-in-tournament)| AC |
 |1700|Easy|[Number of Students Unable to Eat Lunch](https://leetcode.com/problems/number-of-students-unable-to-eat-lunch/)|[C++](https://gist.github.com/huynhthaihoa/8f5d846da60506f62da7cf4e9e046031#file-number-of-students-unable-to-eat-lunch)|AC|
