@@ -173,6 +173,7 @@ https://leetcode.com/tag/array/
 |1700|Easy|[Number of Students Unable to Eat Lunch](https://leetcode.com/problems/number-of-students-unable-to-eat-lunch/)|[C++](https://gist.github.com/huynhthaihoa/8f5d846da60506f62da7cf4e9e046031#file-number-of-students-unable-to-eat-lunch)|AC|
 |1711|Medium|[Count Good Meals](https://leetcode.com/problems/count-good-meals/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-count-good-meals)|TLE (64/70)|
 |1725|Easy|[Number Of Rectangles That Can Form The Largest Square](https://leetcode.com/problems/number-of-rectangles-that-can-form-the-largest-square/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-number-of-rectangles-that-can-form-the-largest-square)|AC|
+|1732|Easy|[Find the Highest Altitude](https://leetcode.com/problems/find-the-highest-altitude/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-find-the-highest-altitude)|AC|
 |1769|Medium|[Minimum Number of Operations to Move All Balls to Each Box](https://leetcode.com/problems/minimum-number-of-operations-to-move-all-balls-to-each-box/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-minimum-number-of-operations-to-move-all-balls-to-each-box)|AC|
 |1773|Easy|[Count Items Matching a Rule](https://leetcode.com/problems/count-items-matching-a-rule/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-count-items-matching-a-rule)|AC|
 |1817|Medium|[Finding the Users Active Minutes](https://leetcode.com/problems/finding-the-users-active-minutes/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-finding-the-users-active-minutes)|AC|
@@ -221,6 +222,7 @@ https://leetcode.com/tag/array/
 |3005|Easy|[Count Elements With Maximum Frequency](https://leetcode.com/problems/count-elements-with-maximum-frequency/)| [C++](https://gist.github.com/huynhthaihoa/367bb02ea0105c924c9c2a2ddeab47ff#file-count-elements-with-maximum-frequency)|AC|
 |3034|Medium|[Number of Subarrays That Match a Pattern I](https://leetcode.com/problems/number-of-subarrays-that-match-a-pattern-i/)| [C++](https://gist.github.com/huynhthaihoa/367bb02ea0105c924c9c2a2ddeab47ff#file-number-of-subarrays-that-match-a-pattern-i)|AC|
 |3092|Medium|[Most Frequent IDs](https://leetcode.com/problems/most-frequent-ids/)| [C++](https://gist.github.com/huynhthaihoa/367bb02ea0105c924c9c2a2ddeab47ff#file-most-frequent-ids)|AC|
+|3096|Medium|[Minimum Levels to Gain More Points](https://leetcode.com/problems/minimum-levels-to-gain-more-points/)| [C++](https://gist.github.com/huynhthaihoa/367bb02ea0105c924c9c2a2ddeab47ff#file-minimum-levels-to-gain-more-points)|AC|
 |3101|Medium|[Count Alternating Subarrays](https://leetcode.com/problems/count-alternating-subarrays/)| [C++](https://gist.github.com/huynhthaihoa/367bb02ea0105c924c9c2a2ddeab47ff#file-count-alternating-subarrays)|AC|
 
 # String
