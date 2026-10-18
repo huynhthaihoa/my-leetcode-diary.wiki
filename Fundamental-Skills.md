@@ -15,7 +15,7 @@ https://leetcode.com/tag/array/
 |Number|Difficulty|Title|Solution|Status|
 |---|---|---|---|---|
 | 1  | Easy  | [Two Sum](https://leetcode.com/problems/two-sum/)  |  [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-two-sum) | AC |
-|  26 | Easy  | [Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/)  | [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-two-sum)  | AC |
+|  26 | Easy  | [Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/)  | [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-remove-duplicates-from-sorted-array)  | AC |
 | 27  | Easy  | [Remove Element](https://leetcode.com/problems/remove-element/)  | [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-remove-element)  | AC |
 | 33  | Medium  | [Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-search-in-rotated-sorted-array)  | AC |
 | 34 | Medium  | [Find First and Last Position of Element in Sorted Array](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-find-first-and-last-position-of-element-in-sorted-array)  | AC |
@@ -45,7 +45,7 @@ https://leetcode.com/tag/array/
 | 119| Easy|[Pascal's Triangle II](https://leetcode.com/problems/pascals-triangle-ii/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-pascals-triangle-ii)|AC|
 | 121| Easy|[Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-best-time-to-buy-and-sell-stock)|AC|
 | 122| Medium|[Best Time to Buy and Sell Stock II](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-best-time-to-buy-and-sell-stock-ii)|TLE (198/200)|
-| 128|Medium|[Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-best-time-to-buy-and-sell-stock-ii)|AC|
+| 128|Medium|[Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-longest-consecutive-sequence)|AC|
 | 139|Hard|[Word Break](https://leetcode.com/problems/word-break/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-word-break)|TLE (35/45)|
 | 153|Medium|[Find Minimum in Rotated Sorted Array](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-find-minimum-in-rotated-sorted-array)|AC|
 | 162|Medium|[Find Peak Element](https://leetcode.com/problems/find-peak-element/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-find-peak-element)|AC|
@@ -161,7 +161,7 @@ https://leetcode.com/tag/array/
 |1534|Easy|[Count Good Triplets](https://leetcode.com/problems/count-good-triplets/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-count-good-triplets)|AC|
 |1561|Medium|[Maximum Number of Coins You Can Get](https://leetcode.com/problems/maximum-number-of-coins-you-can-get/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-maximum-number-of-coins-you-can-get)|AC|
 |1572|Easy|[Matrix Diagonal Sum](https://leetcode.com/problems/matrix-diagonal-sum/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-matrix-diagonal-sum)|AC|
-|1578|Medium|[Minimum Time to Make Rope Colorful](https://leetcode.com/problems/minimum-time-to-make-rope-colorful/)|[C++](https://gist.github.com/huynhthaihoa/e69a7cea261519ad390b65455a3c16fd#file-minimum-time-to-make-rope-colorful)|AC|
+|1578|Medium|[Minimum Time to Make Rope Colorful](https://leetcode.com/problems/minimum-time-to-make-rope-colorful/)|[C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-minimum-time-to-make-rope-colorful)|AC|
 |1588|Easy|[Sum of All Odd Length Subarrays](https://leetcode.com/problems/sum-of-all-odd-length-subarrays/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-sum-of-all-odd-length-subarrays)|AC|
 |1598|Easy|[Crawler Log Folder](https://leetcode.com/problems/crawler-log-folder/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-crawler-log-folder)|AC|
 |1608|Easy|[Special Array With X Elements Greater Than or Equal X](https://leetcode.com/problems/special-array-with-x-elements-greater-than-or-equal-x/)| [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-special-array-with-x-elements-greater-than-or-equal-x)|AC|
@@ -253,7 +253,7 @@ https://leetcode.com/tag/two-pointers/
 |Number|Difficulty|Title|Solution|Status|
 |---|---|---|---|---|
 |19|Medium|[Remove Nth Node From End of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list/)|[C++](https://gist.github.com/huynhthaihoa/8f5d846da60506f62da7cf4e9e046031#file-remove-nth-node-from-end-of-list)|AC|
-|  26 | Easy  | [Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/)  | [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-two-sum)  | AC |
+|  26 | Easy  | [Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/)  | [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-remove-duplicates-from-sorted-array)  | AC |
 | 27  | Easy  | [Remove Element](https://leetcode.com/problems/remove-element/)  | [C++](https://gist.github.com/huynhthaihoa/74c42ed167c51820c7b2011a215f6738#file-remove-element)  | AC |
 | 28  | Easy  |[Find the Index of the First Occurrence in a String](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/)| [C++](https://gist.github.com/huynhthaihoa/fda17d4b781130e61a5837005e34a7cc#file-find-the-index-of-the-first-occurrence-in-a-string)  | AC |
 |61|Medium|[Rotate List](https://leetcode.com/problems/rotate-list/)|[C++](https://gist.github.com/huynhthaihoa/8f5d846da60506f62da7cf4e9e046031#file-rotate-list)|AC|
